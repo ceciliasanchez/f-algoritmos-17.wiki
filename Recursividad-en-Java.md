@@ -12,7 +12,7 @@ Recursiva se denomina a la función que se llama a sí misma.
 
 * Como en las demostraciones por inducción, podemos considerar que tenemos resuelto el problema más simple para resolver el problema más complejo; sin tener que definir la secuencia exacta de pasos necesarios para resolver el problema.
 
-* La recursión permite programar algoritmos aparentemente complicados con un código simple y claro, ahorrando trabajo al programador. A simple vista parece la solución perfecta para muchos problemas, pero hay que tener en cuenta que en ocasiones ralentizará el programa en exceso.  
+* La recursión permite programar algoritmos aparentemente complicados con un código simple y claro, ahorrando trabajo al programador. A simple vista parece la solución perfecta para muchos problemas, pero hay que tener en cuenta que en ocasiones hará lento el programa en exceso.  
 
 
 Ejemplo:
